@@ -9,10 +9,8 @@
       <div class="col-md-6 mb-5 mb-lg-0">
         <h4 class="text-uppercase mb-4 text-align">Around the Web</h4>
         <div class="icon-link">
-          <a href="https://github.com/webenfold/cyzer-jdb">
-![stability-wip](https://github/forks/:user/:repo.svg?label=Fork)
-            <img src="assets/media/github.png"/>
-            <span>Github</span>
+            <span>Github</span><br>
+![github](https://cdn2.iconfinder.com/data/icons/social-icons-circular-color/512/github-512.png)
           </a>
         </div>
       </div>
