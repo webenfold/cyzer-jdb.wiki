@@ -1,5 +1,5 @@
 ## Explanations
-This code is the explanation for adding row
+This code is the explanation for adding a row
 
 ## Code
 <p>This code illustrates - how to add data into table row.</p>
